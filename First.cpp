@@ -8,3 +8,4 @@ int main() {
     int F=A+B;
     cout<<F;
 }
+cpp

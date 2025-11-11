@@ -4,4 +4,7 @@ project(Younai_o)
 set(CMAKE_CXX_STANDARD 20)
 
 add_executable(Younai_o
-        First.cpp)
+        First.cpp
+        Try.cpp
+        Try.h
+)
